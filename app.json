@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Hamma Journey",
+    "slug": "hamma-money",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "hammamoney",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hammamoney.app",
+      "icon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.hammamoney.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Hamma Journey",
+      "shortName": "Journey",
+      "lang": "fr",
+      "scope": "/",
+      "startUrl": "/",
+      "display": "standalone",
+      "orientation": "portrait",
+      "themeColor": "#000000",
+      "backgroundColor": "#000000",
+      "barStyle": "black-translucent",
+      "description": "Hamma Journey est une application personnelle de finances, dettes, épargne, gym et prières.",
+      "favicon": "./assets/favicon.png",
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#000000"
+      }
+    },
+    "extra": {
+      "baseCurrency": "TND"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
